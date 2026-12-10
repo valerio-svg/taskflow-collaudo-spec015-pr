@@ -8,10 +8,12 @@ branch: task/T-000-01-aggiorna-src-app-txt
 claimed_at: 2026-12-10T10:51Z
 depends_on:
 level: base
-approved_commit: 
+approved_commit: b102a528eb805399b0e2ef4f2695657e6bd3c595
 review_mode: report
 delivered_commit: b102a528eb805399b0e2ef4f2695657e6bd3c595
 delivery_base: e3098a25ffa555123f4a5b993e7dcf231f3dfe77
+review_round: 1
+review_report: reviews/T-000-01/round-1.json
 ---
 
 # T-000-01 — Aggiorna src/app.txt
@@ -29,3 +31,4 @@ Aggiungere la riga `v2` in `src/app.txt`.
 - 2026-12-10T10:51Z — valerio/claude@mac — claim (era todo)
 - 2026-12-10T10:51Z — valerio/claude@mac — preflight ok
 - 2026-12-10T10:52Z — valerio/claude@mac — deliver b102a528eb805399b0e2ef4f2695657e6bd3c595 — owner valerio/claude@mac — src/app.txt aggiornato a v2 — persona=valerio — membro=n/d — modello=n/d
+- 2026-12-10T10:52Z — valerio/codex@mac — review approve b102a528eb805399b0e2ef4f2695657e6bd3c595 — giro 1 — revisore valerio/codex@mac — reviews/T-000-01/round-1.json — persona=valerio — membro=n/d — modello=n/d

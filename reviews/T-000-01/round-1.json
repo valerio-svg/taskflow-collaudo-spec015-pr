@@ -1,0 +1,14 @@
+{
+  "task": "T-000-01",
+  "round": 1,
+  "sha": "b102a528eb805399b0e2ef4f2695657e6bd3c595",
+  "reviewer": "valerio/codex@mac",
+  "criteria": [
+    {
+      "id": "AC-1",
+      "outcome": "passato",
+      "evidence": "grep -qx v2 src/app.txt -> exit 0"
+    }
+  ],
+  "verdict": "approve"
+}
