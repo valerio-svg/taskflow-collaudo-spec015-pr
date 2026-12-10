@@ -1,10 +1,10 @@
 ---
 id: SPEC-000
 title: Saluto applicativo
-status: draft
+status: frozen
 author: valerio/claude@mac
 created_at: 2026-12-10T11:00Z
-frozen_at:
+frozen_at: 2026-12-10T10:51Z
 amends:
 target: corrente
 lane_branch:
