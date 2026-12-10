@@ -1,0 +1,39 @@
+# Configurazione del flusso spec/task (letta da tools/task.sh)
+BASE_BRANCH=develop
+REMOTE=origin
+BRANCH_PREFIX=task/
+# Nome dei rami: segnaposto {prefix} {id} {slug} {spec} {date} (data UTC AAAAMMGG del claim).
+# Serve almeno {id} o {slug}. Esempi: '{date}-{slug}' oppure 'feat/{id}-{slug}'. Il default è
+# '{prefix}{id}-{slug}', cioè task/T-001-01-titolo. Il nome si calcola al claim e resta nel campo
+# branch: del task: il task si ritrova da lì, mai dal nome del ramo. `check` rifiuta template non validi.
+# BRANCH_TEMPLATE='{prefix}{id}-{slug}'
+# PUSH=0 mantiene i commit locali. In modalità locale classica usa anche BRANCHES=0.
+PUSH=1
+BRANCHES=1
+# Modalità agentica: BRANCHES=1, worktree separate e revisione prima del merge.
+AGENTIC=1
+# Massimo di worker attivi in modalità agentica (da 1 a 100).
+MAX_WORKERS=2
+# Commit di soli metadati (claim, freeze, review, sospensioni) con [skip ci] quando vengono pushati da soli. 0 per disattivare.
+SKIP_CI_META=1
+# Postazione (task.sh board): escludi da non_collegati nomi o glob separati da spazi. Default: nessun filtro.
+# IGNORE_BRANCHES="release develop_avant 3.1.*"
+# Postazione (task.sh board): soglie di attenzione in ore.
+# Prenotazione senza commit sul ramo, ramo prenotato mai pubblicato, ramo fermo.
+ATTN_CLAIM_HOURS=4
+ATTN_PUBLISH_HOURS=8
+ATTN_IDLE_HOURS=24
+# Identità operative del pilota. Compila entrambe per separare orchestratore e persona.
+# Vuote mantengono compatibilità con le installazioni a identità unica.
+ORCHESTRATOR_ID=""
+HUMAN_ID=""
+# Sul remoto assegna credenziali distinte e proteggi le ref: Taskflow non autentica
+# TASKFLOW_ME. Dai al worker scrittura sul proprio ramo e al revisore accesso in lettura.
+# Limita il ramo di integrazione a orchestratore e persona. Solo la persona integra main.
+# Per il freeze usa un gate umano sulla transizione draft -> frozen nel remoto o nel
+# checkout di controllo. Configura tali protezioni prima di affidarti a ruoli separati.
+# In locale usa checkout e sandbox distinti. Una worktree da sola condivide il Git comune.
+
+STATE_BRANCH=taskflow/state
+
+FINISH_MODE=pr

@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Blocca commit che modificano spec congelate o lasciano spec/task incoerenti.
+exec bash "$(git rev-parse --show-toplevel)/tools/task.sh" check --staged
