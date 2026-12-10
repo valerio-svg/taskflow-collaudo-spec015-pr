@@ -6,7 +6,7 @@ status: todo
 owner:
 branch:
 claimed_at:
-depends_on: []
+depends_on:
 level: base
 ---
 
