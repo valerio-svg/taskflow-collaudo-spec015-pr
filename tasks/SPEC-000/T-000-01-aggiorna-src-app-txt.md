@@ -24,3 +24,4 @@ Aggiungere la riga `v2` in `src/app.txt`.
 
 ## Note / Log
 - 2026-12-10T10:51Z — valerio/claude@mac — claim (era todo)
+- 2026-12-10T10:51Z — valerio/claude@mac — preflight ok
