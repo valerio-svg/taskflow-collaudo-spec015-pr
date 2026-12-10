@@ -1,7 +1,7 @@
 ---
 id: SPEC-000
 title: Saluto applicativo
-status: frozen
+status: done
 author: valerio/claude@mac
 created_at: 2026-12-10T11:00Z
 frozen_at: 2026-12-10T10:51Z
